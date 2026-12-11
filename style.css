@@ -408,3 +408,159 @@ footer a {
 }
 
 
+/* Degree pathway cards */
+
+.program-intro {
+    padding-bottom: 90px;
+}
+
+.pathways-grid {
+    max-width: 1500px;
+    margin: 45px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    text-align: left;
+    align-items: start;
+}
+
+.pathway-card {
+    background: #f7f5f1;
+    overflow: hidden;
+    transition: box-shadow 0.25s, transform 0.25s;
+}
+
+.pathway-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.pathway-photo {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.pathway-content {
+    padding: 30px;
+}
+
+.pathway-label {
+    color: var(--red);
+    font-size: 11px;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.pathway-content h3 {
+    font-family: var(--heading);
+    font-size: 46px;
+    font-weight: 400;
+    margin: 14px 0;
+    line-height: 1.1;
+}
+
+.pathway-content p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.pathway-units {
+    font-size: 14px;
+    font-weight: 700;
+    margin: 24px 0;
+    color: #222;
+}
+
+.pathway-content details {
+    border-top: 1px solid #d9d5cf;
+    padding-top: 20px;
+}
+
+.pathway-content summary {
+    list-style: none;
+    cursor: pointer;
+    font-size: 14px;
+    color: var(--red);
+    font-weight: 700;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.pathway-content summary::-webkit-details-marker {
+    display: none;
+}
+
+.pathway-content summary::after {
+    content: "+";
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.pathway-content details[open] summary::after {
+    content: "−";
+}
+
+.degree-link {
+    display: inline-block;
+    margin-top: 40px;
+    color: var(--red);
+    font-size: 15px;
+    font-weight: 700;
+    border-bottom: 1px solid var(--red);
+    padding-bottom: 5px;
+}
+
+.degree-link:hover {
+    color: var(--dark-red);
+}
+
+
+/* Responsive pathway cards */
+
+@media (max-width: 1000px) {
+
+    .pathways-grid {
+        gap: 18px;
+    }
+
+    .pathway-photo {
+        height: 220px;
+    }
+
+    .pathway-content {
+        padding: 22px;
+    }
+
+    .pathway-content h3 {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .pathways-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin-top: 30px;
+    }
+
+    .pathway-photo {
+        height: 270px;
+    }
+
+    .pathway-content {
+        padding: 25px;
+    }
+
+    .program-intro {
+        padding-bottom: 55px;
+    }
+}
+
+
