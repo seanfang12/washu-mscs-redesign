@@ -223,3 +223,174 @@ footer a {
         font-size: 17px;
     }
 }
+
+
+/* Program statistics */
+
+.program-stats {
+    background-color: #f5f4f2;
+    border-bottom: 1px solid #e5e5e5;
+    padding: 40px 5%;
+}
+
+.stats-container {
+    max-width: 1440px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+}
+
+.stat {
+    text-align: center;
+    padding: 12px 15px;
+    border-right: 1px solid #d5d5d5;
+}
+
+.stat:last-child {
+    border-right: none;
+}
+
+.stat h2 {
+    font-family: Georgia, serif;
+    color: var(--washu-red);
+    font-size: clamp(28px, 3vw, 44px);
+    margin: 0 0 12px;
+    font-weight: bold;
+}
+
+.stat p {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 0 0 6px;
+    line-height: 1.4;
+}
+
+.stat span {
+    font-size: 12px;
+    color: #555555;
+}
+
+
+/* Program overview */
+
+.program-overview {
+    padding: 90px 5%;
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+
+.red-line {
+    width: 45px;
+    height: 4px;
+    background-color: var(--washu-red);
+    margin: 0 auto 25px;
+}
+
+.program-overview h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: normal;
+    margin: 0 0 25px;
+    letter-spacing: -1px;
+}
+
+.overview-description {
+    font-size: 19px;
+    line-height: 1.8;
+    color: #444444;
+    max-width: 780px;
+    margin: 0 auto 40px;
+}
+
+.prerequisites {
+    border-top: 1px solid #dddddd;
+    border-bottom: 1px solid #dddddd;
+    padding: 30px 0;
+    margin-bottom: 30px;
+}
+
+.prerequisites h3 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin: 0 0 25px;
+}
+
+.prerequisite-courses {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 25px;
+}
+
+.course {
+    flex: 1;
+    padding: 10px;
+}
+
+.course span {
+    color: var(--washu-red);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.course h4 {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.prerequisites p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #555555;
+    max-width: 680px;
+    margin: auto;
+}
+
+.text-link {
+    color: var(--washu-red);
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.text-link:hover {
+    text-decoration: underline;
+}
+
+
+/* Responsive statistics and overview */
+
+@media (max-width: 850px) {
+    .stats-container {
+        grid-template-columns: repeat(3, 1fr);
+        row-gap: 25px;
+    }
+
+    .stat {
+        border-right: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stat:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .program-overview {
+        padding: 55px 6%;
+    }
+
+    .overview-description {
+        font-size: 17px;
+    }
+
+    .prerequisite-courses {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
