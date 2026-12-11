@@ -27,8 +27,10 @@
 
             <nav class="main-nav" aria-label="Main navigation">
                 <a href="#program">Academics</a>
-                <a href="https://cse.washu.edu/">Research</a>
-                <a href="https://engineering.washu.edu/academics/graduate-admissions/">Admissions</a>
+                <a href="#research">Research</a>
+                <a href="#careers">Careers</a>
+                <a href="#funding">Tuition</a>
+                <a href="#admissions">Admissions</a>
             </nav>
 
             <a class="button header-apply" href="https://engineering.washu.edu/academics/graduate-admissions/">
@@ -48,6 +50,7 @@
                     Advanced software-focused study.
                     Shape your degree around your interests.
                 </p>
+
                 <div class="hero-buttons">
                     <a class="button hero-apply" href="https://engineering.washu.edu/academics/graduate-admissions/">
                         Apply Now &rarr;
@@ -56,6 +59,7 @@
                         Explore the Program &darr;
                     </a>
                 </div>
+
                 <p class="deadline-note">
                     Next deadline:
                     <strong id="next-deadline">March 1</strong>
@@ -68,44 +72,56 @@
         <section class="program-stats" aria-label="Program statistics">
             <div class="stats-container">
                 <div class="stat">
-                    <p class="stat-number">$126,391</p>
+                    <p class="stat-number">#46</p>
+                    <h2>Graduate Computer Science</h2>
+                    <p>U.S. News 2026 · Tied</p>
+                </div>
+
+                <div class="stat">
+                    <p class="stat-number">#15</p>
+                    <h2>AI Research</h2>
+                    <p>CSRankings · As reported by McKelvey</p>
+                </div>
+
+                <div class="stat">
+                    <p class="stat-number">$126k</p>
                     <h2>Median earnings</h2>
                     <p>One year after graduation</p>
                 </div>
+
                 <div class="stat">
-                    <p class="stat-number">$167,975</p>
-                    <h2>Median earnings</h2>
-                    <p>Four years after graduation</p>
-                </div>
-                <div class="stat">
-                    <p class="stat-number">$69,190</p>
+                    <p class="stat-number">$69k</p>
                     <h2>Annual tuition</h2>
                     <p>2026–27 academic year</p>
                 </div>
             </div>
 
             <details class="stats-source">
-                <summary>Data sources and context</summary>
+                <summary>Data sources and methodology</summary>
                 <p>
-                    Historical earnings figures are based on federal College Scorecard
-                    field-of-study data for computer science master's graduates who
-                    received federal aid and were working and not enrolled.
-                    The one-year figure represents 18 graduates.
-                    These figures do not guarantee individual outcomes.
+                    The graduate CS ranking reflects departmental and doctoral
+                    program reputation, rather than a separate ranking of the
+                    MS in Computer Science. The AI research ranking is reported
+                    by McKelvey Engineering.
                 </p>
                 <p>
-                    Tuition reflects the 2026–27 annual full-time rate
-                    and excludes additional fees and living expenses.
+                    Median earnings were $126,391 one year after graduation
+                    for a historical cohort of 18 federally aided computer
+                    science master's graduates who were working and not enrolled.
+                    Individual outcomes vary.
                 </p>
-                <a href="https://www.connectprep.com/career-intelligence/schools/washington-university-in-st-louis-st-louis-mo/programs/1107-masters/" target="_blank" rel="noopener noreferrer">
-                    Graduate earnings data
-                </a>
-                <a href="https://source.washu.edu/2026/03/2026-27-tuition-housing-meal-plans-fees-announced/" target="_blank" rel="noopener noreferrer">
-                    Official tuition information
-                </a>
+                <p>
+                    Annual full-time tuition is $69,190 for 2026–27,
+                    excluding additional expenses.
+                </p>
+
+                <a href="https://www.forwardpathway.us/us-colleges-ranking/computer-science-grad">CS ranking</a>
+                <a href="https://engineering.washu.edu/academics/graduate-admissions/index.html">AI ranking</a>
+                <a href="https://www.connectprep.com/career-intelligence/schools/washington-university-in-st-louis-st-louis-mo/programs/1107-masters/">Earnings</a>
+                <a href="https://engineering.washu.edu/academics/graduate-admissions/tuition-financial-assistance/index.html">Tuition</a>
             </details>
 
-            <!-- Placeholder: Add verified graduate CS ranking and employment data. -->
+            <!-- Placeholder: Program-specific employment rate pending verification. -->
         </section>
 
         <!-- Degree pathways -->
@@ -231,8 +247,8 @@
 
                 <p class="curriculum-note">
                     Standard degree structure: 18 units of advanced CSE coursework
-                    and 12 elective units. Project and thesis options modify how
-                    capstone credits and breadth requirements are applied.
+                    and 12 elective units. Project and thesis options have
+                    specific capstone and breadth requirements.
                 </p>
 
                 <div class="academic-details">
@@ -296,18 +312,6 @@
                             apply to capstone students. Consult the official department guidance.
                         </p>
                     </details>
-
-                    <details>
-                        <summary>Prerequisite courses</summary>
-                        <ul>
-                            <li>CSE 1301 — Introduction to Computer Science</li>
-                            <li>CSE 2407 — Data Structures and Algorithms</li>
-                        </ul>
-                        <p>
-                            Students may complete equivalent courses, successfully test out,
-                            or complete the prerequisites at the beginning of the program.
-                        </p>
-                    </details>
                 </div>
 
                 <a class="degree-link" href="https://cse.washu.edu/academics/graduate/MS-in-Computer-Science.html">
@@ -315,96 +319,235 @@
                 </a>
             </div>
         </section>
-        
-<!-- Research -->
-<section class="research-banner" id="research">
-    <div class="research-content">
-        <p class="section-label">Research at WashU</p>
-        <h2>Explore what's next.</h2>
-        <p>
-            Discover the research shaping the future of computing,
-            from artificial intelligence to cybersecurity.
-        </p>
-        <a class="outline-button" href="https://cse.washu.edu/faculty-research/index.html">
-            Explore our research &rarr;
-        </a>
-    </div>
-</section>
 
-<!-- Research areas -->
-<section class="program-intro">
-    <p class="eyebrow">Discover your interests</p>
-    <h2>Research without boundaries.</h2>
+        <!-- Research photograph -->
+        <section class="research-banner" id="research">
+            <div class="research-content">
+                <p class="section-label">Research at WashU</p>
+                <h2>Explore what's next.</h2>
+                <p>
+                    Discover the research shaping the future of computing,
+                    from artificial intelligence to cybersecurity.
+                </p>
+                <a class="outline-button" href="https://cse.washu.edu/faculty-research/index.html">
+                    Explore our research &rarr;
+                </a>
+            </div>
+        </section>
 
-    <div class="research-grid">
-        <a href="https://cse.washu.edu/faculty-research/research-areas/Machine-Learning-Artificial-Intelligence.html">
-            Machine Learning & AI <span>&rarr;</span>
-        </a>
+        <!-- Research areas -->
+        <section class="program-intro">
+            <p class="eyebrow">Discover your interests</p>
+            <h2>Research without boundaries.</h2>
 
-        <a href="https://cse.washu.edu/faculty-research/research-areas/Cybersecurity.html">
-            Cybersecurity & Privacy <span>&rarr;</span>
-        </a>
+            <div class="research-grid">
+                <a href="https://cse.washu.edu/faculty-research/research-areas/Machine-Learning-Artificial-Intelligence.html">
+                    Machine Learning & AI <span>&rarr;</span>
+                </a>
+                <a href="https://cse.washu.edu/faculty-research/research-areas/Cybersecurity.html">
+                    Cybersecurity & Privacy <span>&rarr;</span>
+                </a>
+                <a href="https://cse.washu.edu/faculty-research/research-areas/Natural-Language-Processing.html">
+                    Natural Language Processing <span>&rarr;</span>
+                </a>
+                <a href="https://cse.washu.edu/faculty-research/research-areas/Graphics-Vision-Imaging.html">
+                    Graphics, Vision & Imaging <span>&rarr;</span>
+                </a>
+                <a href="https://cse.washu.edu/faculty-research/research-areas/Networked-Systems.html">
+                    Networked Systems <span>&rarr;</span>
+                </a>
+                <a href="https://cse.washu.edu/faculty-research/index.html">
+                    All research areas <span>&rarr;</span>
+                </a>
+            </div>
+        </section>
 
-        <a href="https://cse.washu.edu/faculty-research/research-areas/Natural-Language-Processing.html">
-            Natural Language Processing <span>&rarr;</span>
-        </a>
+        <!-- Careers -->
+        <section class="curriculum-section" id="careers">
+            <p class="eyebrow">Beyond the classroom</p>
+            <h2>Where could your degree take you?</h2>
+            <p class="intro-description">
+                Explore potential career paths across technology,
+                research and engineering.
+            </p>
 
-        <a href="https://cse.washu.edu/faculty-research/research-areas/Graphics-Vision-Imaging.html">
-            Graphics, Vision & Imaging <span>&rarr;</span>
-        </a>
+            <div class="career-grid">
+                <article>
+                    <span class="eyebrow">01</span>
+                    <h3>Software Engineering</h3>
+                    <p>Software development, infrastructure and distributed systems.</p>
+                </article>
+                <article>
+                    <span class="eyebrow">02</span>
+                    <h3>Artificial Intelligence</h3>
+                    <p>Machine learning, intelligent applications and data science.</p>
+                </article>
+                <article>
+                    <span class="eyebrow">03</span>
+                    <h3>Research & Innovation</h3>
+                    <p>Applied research, emerging technologies and advanced computing.</p>
+                </article>
+            </div>
 
-        <a href="https://cse.washu.edu/faculty-research/research-areas/Networked-Systems.html">
-            Networked Systems <span>&rarr;</span>
-        </a>
+            <a class="degree-link" href="https://careers.washu.edu/">
+                Explore career resources &rarr;
+            </a>
 
-        <a href="https://cse.washu.edu/faculty-research/index.html">
-            All research areas <span>&rarr;</span>
-        </a>
-    </div>
-</section>
+            <!-- Placeholder: Add verified program-specific employment outcomes. -->
+        </section>
 
-<!-- Career opportunities -->
-<section class="career-section" id="careers">
-    <p class="eyebrow">Beyond the classroom</p>
-    <h2>Where could your degree take you?</h2>
-    <p class="intro-description">
-        Explore potential career paths across technology,
-        research and engineering.
-    </p>
+        <!-- Tuition and funding -->
+        <section class="program-intro" id="funding">
+            <p class="eyebrow">Tuition & Financial Assistance</p>
+            <h2>Invest in your future.</h2>
+            <p class="intro-description">
+                Understand the cost of graduate study and explore
+                opportunities to fund your education.
+            </p>
 
-    <div class="career-grid">
-        <article>
-            <span>01</span>
-            <h3>Software Engineering</h3>
-            <p>Software development, infrastructure and distributed systems.</p>
-        </article>
+            <div class="funding-grid">
+                <article>
+                    <strong>$34,595</strong>
+                    <h3>Tuition per semester</h3>
+                    <p>Full-time enrollment, 2026–27.</p>
+                </article>
+                <article>
+                    <strong>$16,000</strong>
+                    <h3>Scholarship opportunity</h3>
+                    <p>Maximum Master's Excellence Scholarship for 2027–28.</p>
+                </article>
+                <article>
+                    <strong>Funding</strong>
+                    <h3>Research assistantships</h3>
+                    <p>Competitive opportunities, subject to availability.</p>
+                </article>
+            </div>
 
-        <article>
-            <span>02</span>
-            <h3>Artificial Intelligence</h3>
-            <p>Machine learning, intelligent applications and data science.</p>
-        </article>
+            <div class="academic-details">
+                <details>
+                    <summary>Understanding the cost of attendance</summary>
+                    <p>
+                        Annual tuition for 2026–27 is $69,190.
+                        Students should also budget for housing, food,
+                        transportation, health insurance, books and other fees.
+                        Actual expenses depend on individual circumstances.
+                    </p>
+                    <a class="degree-link" href="https://engineering.washu.edu/academics/graduate-admissions/tuition-financial-assistance/index.html">
+                        Official cost information &rarr;
+                    </a>
+                </details>
+                <details>
+                    <summary>Scholarships and financial assistance</summary>
+                    <p>
+                        Master's students are generally expected to finance
+                        their education independently. Scholarship and
+                        research assistantship opportunities may be available,
+                        but funding is not guaranteed.
+                    </p>
+                    <a class="degree-link" href="https://engineering.washu.edu/academics/graduate-admissions/tuition-financial-assistance/financial-assistance.html">
+                        Explore financial assistance &rarr;
+                    </a>
+                </details>
+            </div>
+        </section>
 
-        <article>
-            <span>03</span>
-            <h3>Research & Innovation</h3>
-            <p>Applied research, emerging technologies and advanced computing.</p>
-        </article>
-    </div>
+        <!-- Admissions -->
+        <section class="curriculum-section" id="admissions">
+            <div class="curriculum-container">
+                <p class="eyebrow">Graduate Admissions</p>
+                <h2>Your next chapter starts here.</h2>
+                <p class="intro-description">
+                    Review the academic prerequisites, application
+                    requirements and upcoming deadlines.
+                </p>
 
-    <a class="degree-link" href="https://careers.washu.edu/">
-        Explore career resources &rarr;
-    </a>
+                <div class="funding-grid">
+                    <article>
+                        <strong>March 1</strong>
+                        <h3>Fall entry</h3>
+                    </article>
+                    <article>
+                        <strong>October 1</strong>
+                        <h3>Spring entry</h3>
+                    </article>
+                    <article>
+                        <strong>2 courses</strong>
+                        <h3>Academic prerequisites</h3>
+                    </article>
+                </div>
 
-    <!-- Placeholder: Add verified program-specific employment rates
-         and graduate employer information when available. -->
-</section>
+                <div class="academic-details">
+                    <details>
+                        <summary>Academic prerequisites</summary>
+                        <ul>
+                            <li>CSE 1301 — Introduction to Computer Science</li>
+                            <li>CSE 2407 — Data Structures and Algorithms</li>
+                        </ul>
+                        <p>
+                            Equivalent coursework, successful placement testing
+                            or completion at the beginning of the program
+                            may satisfy these requirements.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>Application requirements</summary>
+                        <p>
+                            Review the official application checklist for
+                            transcripts, recommendations, application essays,
+                            GRE policies and other supporting documents.
+                        </p>
+                        <a class="degree-link" href="https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html">
+                            Official application checklist &rarr;
+                        </a>
+                    </details>
+
+                    <details>
+                        <summary>International applicants</summary>
+                        <p>
+                            English proficiency test results may be required
+                            depending on your educational background and
+                            eligibility for an exemption.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>Information sessions and application fee waivers</summary>
+                        <p>
+                            Attend a graduate admissions information session
+                            to learn more about the program and available
+                            application fee waiver opportunities.
+                        </p>
+                        <a class="degree-link" href="https://engineering.washu.edu/academics/graduate-admissions/recruitment-schedule.html">
+                            Find an information session &rarr;
+                        </a>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- Apply -->
+        <section class="apply-section" id="contact">
+            <h2>Ready to take the next step?</h2>
+            <p>Start your graduate journey at WashU.</p>
+            <a class="button white-button" href="https://engineering.washu.edu/academics/graduate-admissions/">
+                Start your application &rarr;
+            </a>
+            <p>
+                <a href="https://cse.washu.edu/academics/graduate/MS-in-Computer-Science.html">
+                    Contact the department
+                </a>
+            </p>
+        </section>
 
     </main>
 
+    <!-- Footer -->
     <footer>
         <span class="footer-logo">WashU</span>
         <p>McKelvey School of Engineering</p>
+        <p>Computer Science & Engineering</p>
+        <p>Washington University in St. Louis</p>
         <p>Student redesign project — not an official WashU website.</p>
         <a href="https://cse.washu.edu/academics/graduate/MS-in-Computer-Science.html">
             Original program page
