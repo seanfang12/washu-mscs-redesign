@@ -25,3 +25,4 @@ if (today <= fallDeadline) {
 
 document.querySelector("#next-deadline").textContent = nextDeadline;
 document.querySelector("#entry-term").textContent = entryTerm;
+

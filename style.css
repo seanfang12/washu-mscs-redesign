@@ -2,12 +2,13 @@
 :root {
     --red: #ba0c2f;
     --dark-red: #940925;
-    --text: #222222;
     --cream: #f7f5f1;
+    --text: #222;
     --heading: "Libre Caslon Display", Georgia, serif;
     --body: "DM Sans", Arial, sans-serif;
 }
 
+/* General styles */
 * {
     box-sizing: border-box;
 }
@@ -28,14 +29,28 @@ a {
     text-decoration: none;
 }
 
-a:focus-visible,
-summary:focus-visible {
+h1, h2, h3 {
+    font-family: var(--heading);
+    font-weight: 400;
+}
+
+a:focus-visible, summary:focus-visible {
     outline: 3px solid #d29b42;
-    outline-offset: 5px;
+    outline-offset: 4px;
+}
+
+.eyebrow, .section-label {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.eyebrow {
+    color: var(--red);
 }
 
 /* Header */
-
 .site-header {
     background: white;
     border-top: 4px solid var(--red);
@@ -51,17 +66,17 @@ summary:focus-visible {
     gap: 30px;
 }
 
-.brand {
+.brand, .main-nav, .hero-buttons {
     display: flex;
     align-items: center;
     gap: 20px;
 }
 
-.washu-logo {
+.washu-logo, .footer-logo {
     font-family: Georgia, serif;
     font-size: 42px;
     font-weight: bold;
-    letter-spacing: -2.5px;
+    letter-spacing: -2px;
 }
 
 .school-name {
@@ -73,31 +88,28 @@ summary:focus-visible {
     font-size: 12px;
 }
 
-.school-name strong {
+.school-name strong, .main-nav a:hover {
     color: var(--red);
 }
 
 .main-nav {
-    display: flex;
-    align-items: center;
     gap: 32px;
     font-size: 14px;
     font-weight: 600;
 }
 
-.main-nav a:hover {
-    color: var(--red);
-}
-
 /* Buttons */
-
-.button {
+.button, .outline-button {
     display: inline-block;
-    background: var(--red);
-    color: white;
     padding: 16px 28px;
+    font-size: 15px;
     font-weight: 700;
     transition: background 0.2s;
+}
+
+.button {
+    background: var(--red);
+    color: white;
 }
 
 .button:hover {
@@ -105,30 +117,28 @@ summary:focus-visible {
 }
 
 .header-apply {
-    font-size: 14px;
     white-space: nowrap;
 }
 
-/* Hero */
+.outline-button {
+    border: 1px solid white;
+}
 
+.outline-button:hover {
+    background: white;
+    color: var(--text);
+}
+
+/* Hero photograph */
 .hero {
     min-height: 660px;
     height: 76vh;
-
     background-color: #303030;
-
     background-image:
-        linear-gradient(
-            90deg,
-            rgba(0, 0, 0, 0.78),
-            rgba(0, 0, 0, 0.30) 60%,
-            rgba(0, 0, 0, 0.02)
-        ),
+        linear-gradient(90deg, rgba(0,0,0,.78), rgba(0,0,0,.30) 60%, rgba(0,0,0,.02)),
         url("images/campus.jpeg");
-
     background-size: cover;
     background-position: center 15%;
-
     display: flex;
     align-items: center;
     color: white;
@@ -142,10 +152,6 @@ summary:focus-visible {
 }
 
 .section-label {
-    text-transform: uppercase;
-    letter-spacing: 3px;
-    font-size: 12px;
-    font-weight: 700;
     display: flex;
     align-items: center;
     gap: 12px;
@@ -159,11 +165,8 @@ summary:focus-visible {
 }
 
 .hero h1 {
-    font-family: var(--heading);
-    font-weight: 400;
     font-size: clamp(58px, 6.3vw, 105px);
-    line-height: 0.98;
-    letter-spacing: -1px;
+    line-height: .98;
     margin: 28px 0;
 }
 
@@ -171,12 +174,10 @@ summary:focus-visible {
     font-size: 21px;
     line-height: 1.6;
     max-width: 470px;
-    margin: 0 0 35px;
+    margin-bottom: 35px;
 }
 
 .hero-buttons {
-    display: flex;
-    align-items: center;
     flex-wrap: wrap;
     gap: 16px;
 }
@@ -186,27 +187,10 @@ summary:focus-visible {
     font-size: 17px;
 }
 
-.outline-button {
-    border: 1px solid white;
-    padding: 19px 26px;
-    font-size: 15px;
-    font-weight: 600;
-    transition: background 0.2s;
-}
-
-.outline-button:hover {
-    background: white;
-    color: #222;
-}
-
 .deadline-note {
     margin-top: 25px;
     font-size: 13px;
     line-height: 1.7;
-}
-
-.deadline-note strong {
-    margin-left: 4px;
 }
 
 .deadline-note span {
@@ -214,24 +198,23 @@ summary:focus-visible {
 }
 
 /* Statistics */
-
 .program-stats {
     background: var(--red);
     color: white;
     padding: 45px 6% 24px;
 }
 
-.stats-container {
-    max-width: 1450px;
-    margin: auto;
+.stats-container, .pathways-grid, .curriculum-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 1500px;
+    margin: auto;
 }
 
 .stat {
     text-align: center;
     padding: 15px 25px;
-    border-right: 1px solid rgba(255, 255, 255, 0.35);
+    border-right: 1px solid rgba(255,255,255,.35);
 }
 
 .stat:last-child {
@@ -240,32 +223,31 @@ summary:focus-visible {
 
 .stat .stat-number {
     font-family: var(--heading);
-    font-size: clamp(48px, 5vw, 76px);
+    font-size: clamp(40px, 5vw, 76px);
     line-height: 1;
     margin: 0 0 18px;
 }
 
 .stat h2 {
-    margin: 0 0 6px;
+    font-family: var(--body);
     font-size: 17px;
     font-weight: 600;
+    margin: 0 0 6px;
+}
+
+.stat p, .stats-source {
+    font-size: 13px;
 }
 
 .stat p {
-    font-size: 13px;
     margin: 0;
 }
 
 .stats-source {
     max-width: 850px;
     margin: 22px auto 0;
-    font-size: 12px;
     text-align: center;
     line-height: 1.7;
-}
-
-.stats-source summary {
-    cursor: pointer;
 }
 
 .stats-source a {
@@ -273,166 +255,53 @@ summary:focus-visible {
     margin: 0 10px;
 }
 
-/* Program introduction */
-
-.program-intro {
+/* Shared section styles */
+.program-intro, .curriculum-section {
+    padding: 80px 6%;
     text-align: center;
-    padding: 75px 6% 50px;
 }
 
-.eyebrow {
-    color: var(--red);
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    font-size: 12px;
-    font-weight: 700;
-}
-
-.program-intro h2 {
-    font-family: var(--heading);
-    font-weight: 400;
+.program-intro h2, .curriculum-section h2 {
     font-size: clamp(42px, 5vw, 72px);
     line-height: 1.1;
     margin: 14px 0;
 }
 
 .intro-description {
+    max-width: 640px;
+    margin: 15px auto 0;
     font-size: 17px;
     color: #555;
     line-height: 1.7;
-    max-width: 640px;
-    margin: 15px auto 0;
 }
 
-/* Footer */
-
-footer {
-    background: #222;
-    color: white;
-    padding: 45px 6%;
-    font-size: 13px;
-    line-height: 1.7;
+.degree-link {
+    display: inline-block;
+    margin-top: 35px;
+    color: var(--red);
+    font-size: 15px;
+    font-weight: 700;
+    border-bottom: 1px solid var(--red);
+    padding-bottom: 5px;
 }
 
-.footer-logo {
-    font-family: Georgia, serif;
-    font-size: 32px;
-    font-weight: bold;
-}
-
-footer a {
-    text-decoration: underline;
-}
-
-/* Tablet layout */
-
-@media (max-width: 1000px) {
-    .main-nav {
-        display: none;
-    }
-
-    .hero {
-        min-height: 620px;
-    }
-
-    .stat .stat-number {
-        font-size: 48px;
-    }
-}
-
-/* Mobile layout */
-
-@media (max-width: 600px) {
-    .header-container {
-        padding: 16px 5%;
-        gap: 10px;
-    }
-
-    .brand {
-        gap: 12px;
-    }
-
-    .washu-logo {
-        font-size: 30px;
-    }
-
-    .school-name {
-        font-size: 10px;
-        padding-left: 12px;
-    }
-
-    .header-apply {
-        display: none;
-    }
-
-    .hero {
-        height: auto;
-        min-height: 620px;
-        background-position: 60% center;
-    }
-
-    .hero h1 {
-        font-size: 53px;
-    }
-
-    .hero-description {
-        font-size: 18px;
-    }
-
-    .hero-buttons {
-        align-items: flex-start;
-        flex-direction: column;
-    }
-
-    .stats-container {
-        grid-template-columns: 1fr;
-    }
-
-    .stat {
-        padding: 28px 10px;
-        border-right: none;
-        border-bottom: 1px solid rgba(255, 255, 255, 0.35);
-    }
-
-    .stat:last-child {
-        border-bottom: none;
-    }
-
-    .stat .stat-number {
-        font-size: 60px;
-    }
-
-    .program-intro {
-        padding: 55px 6% 40px;
-    }
-}
-
-
-/* Degree pathway cards */
-
-.program-intro {
-    padding-bottom: 90px;
-}
-
+/* Degree pathways */
 .pathways-grid {
-    max-width: 1500px;
-    margin: 45px auto 0;
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 28px;
+    margin-top: 45px;
     text-align: left;
     align-items: start;
 }
 
 .pathway-card {
-    background: #f7f5f1;
+    background: var(--cream);
     overflow: hidden;
-    transition: box-shadow 0.25s, transform 0.25s;
+    transition: transform .25s, box-shadow .25s;
 }
 
 .pathway-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 12px 30px rgba(0,0,0,.08);
 }
 
 .pathway-photo {
@@ -446,33 +315,29 @@ footer a {
     padding: 30px;
 }
 
-.pathway-label {
-    color: var(--red);
-    font-size: 11px;
-    text-transform: uppercase;
-    font-weight: 700;
-    letter-spacing: 1.5px;
-}
-
 .pathway-content h3 {
-    font-family: var(--heading);
     font-size: 46px;
-    font-weight: 400;
-    margin: 14px 0;
     line-height: 1.1;
+    margin: 14px 0;
 }
 
-.pathway-content p {
-    color: #555;
+.pathway-content p, .curriculum-grid p, .curriculum-grid li,
+.academic-details p, .academic-details li {
     font-size: 15px;
     line-height: 1.7;
+    color: #555;
 }
 
-.pathway-units {
+.pathway-content .pathway-units {
     font-size: 14px;
     font-weight: 700;
+    color: var(--text);
     margin: 24px 0;
-    color: #222;
+}
+
+/* Expandable sections */
+summary {
+    cursor: pointer;
 }
 
 .pathway-content details {
@@ -480,50 +345,201 @@ footer a {
     padding-top: 20px;
 }
 
-.pathway-content summary {
+.pathway-content summary, .academic-details summary {
     list-style: none;
-    cursor: pointer;
-    font-size: 14px;
-    color: var(--red);
-    font-weight: 700;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 12px;
+    gap: 15px;
+    font-weight: 600;
 }
 
-.pathway-content summary::-webkit-details-marker {
+.pathway-content summary {
+    font-size: 14px;
+    color: var(--red);
+}
+
+summary::-webkit-details-marker {
     display: none;
 }
 
-.pathway-content summary::after {
+.pathway-content summary::after,
+.academic-details summary::after {
     content: "+";
-    font-size: 22px;
-    font-weight: 400;
+    font-size: 25px;
+    color: var(--red);
 }
 
-.pathway-content details[open] summary::after {
+details[open] > summary::after {
     content: "−";
 }
 
-.degree-link {
-    display: inline-block;
-    margin-top: 40px;
+/* Curriculum */
+.curriculum-section {
+    background: var(--cream);
+}
+
+.curriculum-container {
+    max-width: 1250px;
+    margin: auto;
+}
+
+.credit-total {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 15px;
+    margin: 40px 0 25px;
+    font-weight: 600;
+}
+
+.credit-total strong {
+    font-family: var(--heading);
+    font-size: 85px;
+    font-weight: 400;
+    line-height: 1;
     color: var(--red);
-    font-size: 15px;
-    font-weight: 700;
-    border-bottom: 1px solid var(--red);
-    padding-bottom: 5px;
 }
 
-.degree-link:hover {
-    color: var(--dark-red);
+.credit-bar {
+    display: grid;
+    grid-template-columns: 9fr 9fr 12fr;
+    gap: 4px;
 }
 
+.credit-segment {
+    color: white;
+    padding: 25px 5px;
+    text-align: center;
+}
 
-/* Responsive pathway cards */
+.credit-segment strong {
+    display: block;
+    font-family: var(--heading);
+    font-size: 60px;
+    font-weight: 400;
+}
 
+.credit-segment span {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.breadth-segment {
+    background: var(--red);
+}
+
+.departmental-segment {
+    background: #80182e;
+}
+
+.elective-segment {
+    background: #292929;
+}
+
+.curriculum-grid {
+    grid-template-columns: 9fr 9fr 12fr;
+    gap: 30px;
+    text-align: left;
+    margin-top: 30px;
+}
+
+.curriculum-grid h3 {
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.curriculum-grid ul {
+    padding-left: 18px;
+}
+
+.curriculum-note {
+    max-width: 800px;
+    margin: 30px auto;
+    font-size: 13px;
+    color: #555;
+    line-height: 1.7;
+}
+
+.academic-details {
+    max-width: 1050px;
+    margin: 40px auto 0;
+    text-align: left;
+    border-top: 1px solid #ccc5bc;
+}
+
+.academic-details details {
+    border-bottom: 1px solid #ccc5bc;
+}
+
+.academic-details summary {
+    padding: 22px 0;
+    font-size: 17px;
+}
+
+.academic-details summary:hover {
+    color: var(--red);
+}
+
+/* Degree comparison table */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.comparison-table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    background: white;
+    font-size: 14px;
+}
+
+.comparison-table thead {
+    background: var(--red);
+    color: white;
+}
+
+.comparison-table th, .comparison-table td {
+    text-align: left;
+    padding: 16px;
+    border-bottom: 1px solid #ddd;
+}
+
+.comparison-table tbody tr:nth-child(even) {
+    background: #f2efea;
+}
+
+/* Footer */
+footer {
+    background: #222;
+    color: white;
+    padding: 45px 6%;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.footer-logo {
+    font-size: 32px;
+}
+
+footer a {
+    text-decoration: underline;
+}
+
+/* Tablet and mobile */
 @media (max-width: 1000px) {
+    .header-container {
+        flex-wrap: wrap;
+    }
+
+    .main-nav {
+        order: 3;
+        width: 100%;
+    }
+
+    .hero {
+        min-height: 620px;
+    }
 
     .pathways-grid {
         gap: 18px;
@@ -543,24 +559,84 @@ footer a {
 }
 
 @media (max-width: 700px) {
+    .header-container {
+        padding: 16px 5%;
+        gap: 15px;
+    }
 
-    .pathways-grid {
+    .washu-logo {
+        font-size: 30px;
+    }
+
+    .school-name {
+        font-size: 10px;
+        padding-left: 12px;
+    }
+
+    .main-nav {
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 13px;
+    }
+
+    .header-apply {
+        display: none;
+    }
+
+    .hero {
+        height: auto;
+        background-position: 60% center;
+    }
+
+    .hero h1 {
+        font-size: clamp(42px, 10vw, 58px);
+    }
+
+    .hero-description {
+        font-size: 18px;
+    }
+
+    .hero-buttons {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .stats-container, .pathways-grid, .curriculum-grid {
         grid-template-columns: 1fr;
-        gap: 30px;
-        margin-top: 30px;
+        gap: 25px;
+    }
+
+    .stat {
+        border-right: none;
+        border-bottom: 1px solid rgba(255,255,255,.35);
+        padding: 25px 10px;
+    }
+
+    .stat:last-child {
+        border-bottom: none;
+    }
+
+    .program-intro, .curriculum-section {
+        padding: 55px 6%;
     }
 
     .pathway-photo {
         height: 270px;
     }
 
-    .pathway-content {
-        padding: 25px;
+    .credit-segment strong {
+        font-size: 40px;
     }
 
-    .program-intro {
-        padding-bottom: 55px;
+    .credit-segment span {
+        font-size: 10px;
+    }
+
+    .credit-total strong {
+        font-size: 65px;
     }
 }
+
+
 
 
