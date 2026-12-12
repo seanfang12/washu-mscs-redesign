@@ -867,6 +867,125 @@ footer p {
 }
 
 
+/* Final desktop refinements */
 
+@media (min-width: 1151px) {
+    .header-container {
+        max-width: 2000px;
+        padding: 22px 4%;
+    }
 
+    .washu-logo {
+        width: 190px;
+    }
 
+    .school-name {
+        font-size: 15px;
+    }
+
+    .main-nav {
+        font-size: 17px;
+        gap: 26px;
+    }
+
+    .header-apply {
+        font-size: 16px;
+        padding: 18px 30px;
+    }
+
+    /* Hero */
+    .hero {
+        height: 79vh;
+        min-height: 640px;
+        background-position: center;
+    }
+
+    .hero-content {
+        width: 85%;
+        max-width: 1650px;
+        margin: auto;
+    }
+
+    .hero h1 {
+        font-size: clamp(64px, 5.5vw, 96px);
+        line-height: 1.08;
+        margin: 22px 0;
+    }
+
+    .hero-description {
+        font-size: 22px;
+        max-width: 580px;
+    }
+
+    .hero-buttons a {
+        font-size: 16px;
+        padding: 18px 28px;
+    }
+
+    .section-label {
+        font-size: 13px;
+    }
+
+    .deadline-note {
+        font-size: 14px;
+    }
+
+    /* Statistics */
+    .program-stats {
+        padding: 55px 5% 30px;
+    }
+
+    .stats-container {
+        max-width: 1800px;
+    }
+
+    .stat .stat-number {
+        font-size: clamp(55px, 5vw, 85px);
+    }
+
+    .stat h2 {
+        font-size: 19px;
+    }
+
+    .stat p, .stats-source {
+        font-size: 15px;
+    }
+
+    /* Content spacing */
+    .section {
+        padding: 65px 5%;
+    }
+
+    .three-column {
+        max-width: 1850px;
+    }
+
+    .content-container {
+        max-width: 1650px;
+    }
+
+    .information-grid {
+        max-width: 1700px;
+    }
+
+    .academic-details {
+        max-width: 1350px;
+    }
+
+    .pathway-photo {
+        height: 330px;
+    }
+}
+
+.intro-description {
+    font-size: 19px;
+}
+
+.pathway-content p,
+.curriculum-grid p,
+.curriculum-grid li,
+.academic-details p,
+.academic-details li,
+.information-grid p {
+    font-size: 17px;
+}
