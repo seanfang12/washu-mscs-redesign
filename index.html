@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore the MS in Computer Science at WashU.">
+    <meta name="description" content="Explore the Master of Science in Computer Science at WashU.">
     <title>MS in Computer Science | WashU</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,20 +12,24 @@
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
-<body>
+<body id="top">
 
     <!-- Header -->
     <header class="site-header">
         <div class="header-container">
-            <a class="brand" href="https://www.washu.edu/">
-                <span class="washu-logo">WashU</span>
+            <a class="brand" href="#top">
+                <img src="images/logo.png" alt="WashU" class="washu-logo">
                 <span class="school-name">
                     <strong>McKelvey School of Engineering</strong>
-                    <span>Computer Science & Engineering</span>
+                    <span>Computer Science &amp; Engineering</span>
                 </span>
             </a>
 
-            <nav class="main-nav" aria-label="Main navigation">
+            <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+                Menu &#9776;
+            </button>
+
+            <nav class="main-nav" id="main-nav" aria-label="Main navigation">
                 <a href="#program">Academics</a>
                 <a href="#research">Research</a>
                 <a href="#careers">Careers</a>
@@ -52,7 +56,7 @@
                 </p>
 
                 <div class="hero-buttons">
-                    <a class="button hero-apply" href="https://engineering.washu.edu/academics/graduate-admissions/">
+                    <a class="button" href="https://engineering.washu.edu/academics/graduate-admissions/">
                         Apply Now &rarr;
                     </a>
                     <a class="outline-button" href="#program">
@@ -68,7 +72,7 @@
             </div>
         </section>
 
-        <!-- Program statistics -->
+        <!-- Statistics -->
         <section class="program-stats" aria-label="Program statistics">
             <div class="stats-container">
                 <div class="stat">
@@ -76,56 +80,54 @@
                     <h2>Graduate Computer Science</h2>
                     <p>U.S. News 2026 · Tied</p>
                 </div>
-
                 <div class="stat">
                     <p class="stat-number">#15</p>
                     <h2>AI Research</h2>
-                    <p>CSRankings · As reported by McKelvey</p>
+                    <p>CSRankings · Reported by McKelvey</p>
                 </div>
-
                 <div class="stat">
                     <p class="stat-number">$126k</p>
                     <h2>Median earnings</h2>
                     <p>One year after graduation</p>
                 </div>
-
                 <div class="stat">
-                    <p class="stat-number">$69k</p>
-                    <h2>Annual tuition</h2>
-                    <p>2026–27 academic year</p>
+                    <p class="stat-number">$16k</p>
+                    <h2>Merit scholarship</h2>
+                    <p>Up to · 2027–28</p>
                 </div>
             </div>
 
             <details class="stats-source">
                 <summary>Data sources and methodology</summary>
                 <p>
-                    The graduate CS ranking reflects departmental and doctoral
-                    program reputation, rather than a separate ranking of the
-                    MS in Computer Science. The AI research ranking is reported
-                    by McKelvey Engineering.
+                    The 2026 graduate CS ranking is reported by Forward Pathway
+                    using U.S. News rankings. It reflects departmental reputation,
+                    not a separate ranking of this master's degree.
                 </p>
                 <p>
-                    Median earnings were $126,391 one year after graduation
-                    for a historical cohort of 18 federally aided computer
-                    science master's graduates who were working and not enrolled.
-                    Individual outcomes vary.
+                    The AI ranking is advertised by McKelvey Engineering.
+                    CSRankings results vary by research category and time period.
                 </p>
                 <p>
-                    Annual full-time tuition is $69,190 for 2026–27,
-                    excluding additional expenses.
+                    ConnectPrep reports median earnings of $126,391 one year
+                    after graduation and $167,975 four years after graduation
+                    using federal College Scorecard data. The one-year figure
+                    represents 18 federally aided graduates who were working
+                    and not enrolled. Individual outcomes vary.
                 </p>
-
+                <p>
+                    The scholarship figure represents the maximum Master's
+                    Excellence Scholarship for 2027–28, subject to eligibility.
+                </p>
                 <a href="https://www.forwardpathway.us/us-colleges-ranking/computer-science-grad">CS ranking</a>
-                <a href="https://engineering.washu.edu/academics/graduate-admissions/index.html">AI ranking</a>
+                <a href="https://engineering.washu.edu/academics/graduate-admissions/">AI ranking</a>
                 <a href="https://www.connectprep.com/career-intelligence/schools/washington-university-in-st-louis-st-louis-mo/programs/1107-masters/">Earnings</a>
-                <a href="https://engineering.washu.edu/academics/graduate-admissions/tuition-financial-assistance/index.html">Tuition</a>
+                <a href="https://engineering.washu.edu/academics/graduate-admissions/tuition-financial-assistance/index.html">Scholarship</a>
             </details>
-
-            <!-- Placeholder: Program-specific employment rate pending verification. -->
         </section>
 
         <!-- Degree pathways -->
-        <section class="program-intro" id="program">
+        <section class="section" id="program">
             <p class="eyebrow">The MS in Computer Science</p>
             <h2>Three paths. One degree.</h2>
             <p class="intro-description">
@@ -133,9 +135,9 @@
                 or explore original research through a thesis.
             </p>
 
-            <div class="pathways-grid">
+            <div class="three-column pathways-grid">
                 <article class="pathway-card">
-                    <img src="images/picture1.jpeg" alt="Students working with an instructor" class="pathway-photo">
+                    <img src="images/picture1.jpeg" alt="Students working with an instructor" class="pathway-photo" loading="lazy">
                     <div class="pathway-content">
                         <span class="eyebrow">01 — Course option</span>
                         <h3>Coursework</h3>
@@ -152,7 +154,7 @@
                 </article>
 
                 <article class="pathway-card">
-                    <img src="images/picture3.jpeg" alt="Students working together on campus" class="pathway-photo">
+                    <img src="images/picture3.jpeg" alt="Students working together on campus" class="pathway-photo" loading="lazy">
                     <div class="pathway-content">
                         <span class="eyebrow">02 — Project option</span>
                         <h3>Project</h3>
@@ -161,15 +163,16 @@
                         <details>
                             <summary>Explore this pathway</summary>
                             <p>
-                                Complete a one-semester or two-semester project through CSE 7998.
-                                Capstone units count toward the degree after a successful defense.
+                                Complete a one-semester or two-semester project
+                                through CSE 7998. Capstone credits count after
+                                a successful defense.
                             </p>
                         </details>
                     </div>
                 </article>
 
                 <article class="pathway-card">
-                    <img src="images/picture2.jpeg" alt="Researchers working in a laboratory" class="pathway-photo">
+                    <img src="images/picture2.jpeg" alt="Researchers working in a laboratory" class="pathway-photo" loading="lazy">
                     <div class="pathway-content">
                         <span class="eyebrow">03 — Thesis option</span>
                         <h3>Thesis</h3>
@@ -179,8 +182,8 @@
                             <summary>Explore this pathway</summary>
                             <p>
                                 Complete a two-semester thesis through CSE 7998.
-                                After a successful defense, six units count toward the degree
-                                and breadth requirements are waived.
+                                After a successful defense, six units count toward
+                                the degree and breadth requirements are waived.
                             </p>
                         </details>
                     </div>
@@ -193,11 +196,11 @@
         </section>
 
         <!-- Curriculum -->
-        <section class="curriculum-section" id="curriculum">
-            <div class="curriculum-container">
+        <section class="section cream" id="curriculum">
+            <div class="content-container">
                 <p class="eyebrow">Academic Experience</p>
                 <h2>Build your degree.</h2>
-                <p class="intro-description">Explore the structure of the 30-unit master's program.</p>
+                <p class="intro-description">Explore the standard coursework structure.</p>
 
                 <div class="credit-total">
                     <strong>30</strong>
@@ -219,10 +222,9 @@
                     </div>
                 </div>
 
-                <div class="curriculum-grid">
+                <div class="three-column curriculum-grid">
                     <article>
                         <h3>Breadth coursework</h3>
-                        <p>Three advanced courses covering:</p>
                         <ul>
                             <li>Theoretical Computer Science</li>
                             <li>Software Systems</li>
@@ -231,24 +233,17 @@
                     </article>
                     <article>
                         <h3>Departmental coursework</h3>
-                        <p>
-                            Select additional 5000-level CSE courses
-                            that align with your academic interests.
-                        </p>
+                        <p>Select additional 5000-level CSE courses that align with your academic interests.</p>
                     </article>
                     <article>
                         <h3>Electives</h3>
-                        <p>
-                            Choose eligible 4000-level and 5000-level CSE courses,
-                            including approved courses outside the department.
-                        </p>
+                        <p>Choose eligible 4000-level and 5000-level CSE courses, including approved outside-department courses.</p>
                     </article>
                 </div>
 
-                <p class="curriculum-note">
-                    Standard degree structure: 18 units of advanced CSE coursework
-                    and 12 elective units. Project and thesis options have
-                    specific capstone and breadth requirements.
+                <p class="small-note">
+                    Project and thesis options modify how capstone credits
+                    and breadth requirements are applied.
                 </p>
 
                 <div class="academic-details">
@@ -294,7 +289,7 @@
                         </div>
                         <p>
                             Project and thesis students register for CSE 7998.
-                            Capstone credits count only after a successful defense.
+                            Credits count after a successful defense.
                             Approved project work may satisfy one breadth requirement.
                         </p>
                     </details>
@@ -307,10 +302,7 @@
                             <li>Normally, up to six approved outside-department units may count toward electives.</li>
                             <li>Independent study and courses with an N designation do not count toward the degree.</li>
                         </ul>
-                        <p>
-                            Additional grading, progress-report and defense requirements
-                            apply to capstone students. Consult the official department guidance.
-                        </p>
+                        <p>Additional grading, progress-report and defense requirements apply to capstone students.</p>
                     </details>
                 </div>
 
@@ -320,7 +312,7 @@
             </div>
         </section>
 
-        <!-- Research photograph -->
+        <!-- Research -->
         <section class="research-banner" id="research">
             <div class="research-content">
                 <p class="section-label">Research at WashU</p>
@@ -335,23 +327,22 @@
             </div>
         </section>
 
-        <!-- Research areas -->
-        <section class="program-intro">
+        <section class="section">
             <p class="eyebrow">Discover your interests</p>
             <h2>Research without boundaries.</h2>
 
-            <div class="research-grid">
+            <div class="three-column research-grid">
                 <a href="https://cse.washu.edu/faculty-research/research-areas/Machine-Learning-Artificial-Intelligence.html">
-                    Machine Learning & AI <span>&rarr;</span>
+                    Machine Learning &amp; AI <span>&rarr;</span>
                 </a>
                 <a href="https://cse.washu.edu/faculty-research/research-areas/Cybersecurity.html">
-                    Cybersecurity & Privacy <span>&rarr;</span>
+                    Cybersecurity &amp; Privacy <span>&rarr;</span>
                 </a>
                 <a href="https://cse.washu.edu/faculty-research/research-areas/Natural-Language-Processing.html">
                     Natural Language Processing <span>&rarr;</span>
                 </a>
                 <a href="https://cse.washu.edu/faculty-research/research-areas/Graphics-Vision-Imaging.html">
-                    Graphics, Vision & Imaging <span>&rarr;</span>
+                    Graphics, Vision &amp; Imaging <span>&rarr;</span>
                 </a>
                 <a href="https://cse.washu.edu/faculty-research/research-areas/Networked-Systems.html">
                     Networked Systems <span>&rarr;</span>
@@ -363,15 +354,14 @@
         </section>
 
         <!-- Careers -->
-        <section class="curriculum-section" id="careers">
+        <section class="section cream" id="careers">
             <p class="eyebrow">Beyond the classroom</p>
             <h2>Where could your degree take you?</h2>
             <p class="intro-description">
-                Explore potential career paths across technology,
-                research and engineering.
+                Explore potential career paths across technology, research and engineering.
             </p>
 
-            <div class="career-grid">
+            <div class="three-column information-grid career-grid">
                 <article>
                     <span class="eyebrow">01</span>
                     <h3>Software Engineering</h3>
@@ -384,28 +374,34 @@
                 </article>
                 <article>
                     <span class="eyebrow">03</span>
-                    <h3>Research & Innovation</h3>
+                    <h3>Research &amp; Innovation</h3>
                     <p>Applied research, emerging technologies and advanced computing.</p>
                 </article>
             </div>
 
-            <a class="degree-link" href="https://careers.washu.edu/">
-                Explore career resources &rarr;
-            </a>
+            <div class="link-group">
+                <a class="degree-link" href="https://careers.washu.edu/">
+                    Career resources &rarr;
+                </a>
+                <a class="degree-link" href="https://careers.washu.edu/channels/career-outcomes/">
+                    Career outcomes &rarr;
+                </a>
+            </div>
 
-            <!-- Placeholder: Add verified program-specific employment outcomes. -->
+            <p class="small-note">
+                Program-specific employment rate: not verified for this redesign.
+            </p>
         </section>
 
         <!-- Tuition and funding -->
-        <section class="program-intro" id="funding">
-            <p class="eyebrow">Tuition & Financial Assistance</p>
+        <section class="section" id="funding">
+            <p class="eyebrow">Tuition &amp; Financial Assistance</p>
             <h2>Invest in your future.</h2>
             <p class="intro-description">
-                Understand the cost of graduate study and explore
-                opportunities to fund your education.
+                Understand the cost of graduate study and explore funding opportunities.
             </p>
 
-            <div class="funding-grid">
+            <div class="three-column information-grid funding-grid">
                 <article>
                     <strong>$34,595</strong>
                     <h3>Tuition per semester</h3>
@@ -413,7 +409,7 @@
                 </article>
                 <article>
                     <strong>$16,000</strong>
-                    <h3>Scholarship opportunity</h3>
+                    <h3>Merit scholarship</h3>
                     <p>Maximum Master's Excellence Scholarship for 2027–28.</p>
                 </article>
                 <article>
@@ -429,39 +425,34 @@
                     <p>
                         Annual tuition for 2026–27 is $69,190.
                         Students should also budget for housing, food,
-                        transportation, health insurance, books and other fees.
-                        Actual expenses depend on individual circumstances.
+                        transportation, insurance, books and other fees.
                     </p>
-                    <a class="degree-link" href="https://engineering.washu.edu/academics/graduate-admissions/tuition-financial-assistance/index.html">
-                        Official cost information &rarr;
-                    </a>
                 </details>
                 <details>
                     <summary>Scholarships and financial assistance</summary>
                     <p>
-                        Master's students are generally expected to finance
-                        their education independently. Scholarship and
-                        research assistantship opportunities may be available,
-                        but funding is not guaranteed.
+                        Master's students are generally expected to finance their
+                        education independently. Scholarships and research
+                        assistantships may be available, but are not guaranteed.
                     </p>
-                    <a class="degree-link" href="https://engineering.washu.edu/academics/graduate-admissions/tuition-financial-assistance/financial-assistance.html">
-                        Explore financial assistance &rarr;
-                    </a>
                 </details>
             </div>
+
+            <a class="degree-link" href="https://engineering.washu.edu/academics/graduate-admissions/tuition-financial-assistance/index.html">
+                Official tuition and funding information &rarr;
+            </a>
         </section>
 
         <!-- Admissions -->
-        <section class="curriculum-section" id="admissions">
-            <div class="curriculum-container">
+        <section class="section cream" id="admissions">
+            <div class="content-container">
                 <p class="eyebrow">Graduate Admissions</p>
                 <h2>Your next chapter starts here.</h2>
                 <p class="intro-description">
-                    Review the academic prerequisites, application
-                    requirements and upcoming deadlines.
+                    Review application requirements and upcoming deadlines.
                 </p>
 
-                <div class="funding-grid">
+                <div class="three-column information-grid funding-grid">
                     <article>
                         <strong>March 1</strong>
                         <h3>Fall entry</h3>
@@ -484,18 +475,16 @@
                             <li>CSE 2407 — Data Structures and Algorithms</li>
                         </ul>
                         <p>
-                            Equivalent coursework, successful placement testing
-                            or completion at the beginning of the program
-                            may satisfy these requirements.
+                            Equivalent coursework, successful testing or completion
+                            at the beginning of the program may satisfy these requirements.
                         </p>
                     </details>
 
                     <details>
                         <summary>Application requirements</summary>
                         <p>
-                            Review the official application checklist for
-                            transcripts, recommendations, application essays,
-                            GRE policies and other supporting documents.
+                            Review the official checklist for transcripts,
+                            recommendations, essays, GRE policies and supporting documents.
                         </p>
                         <a class="degree-link" href="https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html">
                             Official application checklist &rarr;
@@ -505,21 +494,19 @@
                     <details>
                         <summary>International applicants</summary>
                         <p>
-                            English proficiency test results may be required
-                            depending on your educational background and
-                            eligibility for an exemption.
+                            English proficiency testing may be required depending
+                            on your educational background and eligibility for an exemption.
                         </p>
                     </details>
 
                     <details>
-                        <summary>Information sessions and application fee waivers</summary>
+                        <summary>Information sessions and fee waivers</summary>
                         <p>
-                            Attend a graduate admissions information session
-                            to learn more about the program and available
+                            Explore graduate admissions events and available
                             application fee waiver opportunities.
                         </p>
-                        <a class="degree-link" href="https://engineering.washu.edu/academics/graduate-admissions/recruitment-schedule.html">
-                            Find an information session &rarr;
+                        <a class="degree-link" href="https://engineering.washu.edu/academics/graduate-admissions/">
+                            Graduate admissions information &rarr;
                         </a>
                     </details>
                 </div>
@@ -527,34 +514,48 @@
         </section>
 
         <!-- Apply -->
-        <section class="apply-section" id="contact">
+        <section class="section apply-section">
             <h2>Ready to take the next step?</h2>
             <p>Start your graduate journey at WashU.</p>
             <a class="button white-button" href="https://engineering.washu.edu/academics/graduate-admissions/">
                 Start your application &rarr;
             </a>
-            <p>
-                <a href="https://cse.washu.edu/academics/graduate/MS-in-Computer-Science.html">
-                    Contact the department
-                </a>
-            </p>
+            <p>Graduate program inquiries: <a href="tel:3149356132">314-935-6132</a></p>
         </section>
 
     </main>
 
     <!-- Footer -->
     <footer>
-        <span class="footer-logo">WashU</span>
-        <p>McKelvey School of Engineering</p>
-        <p>Computer Science & Engineering</p>
-        <p>Washington University in St. Louis</p>
-        <p>Student redesign project — not an official WashU website.</p>
-        <a href="https://cse.washu.edu/academics/graduate/MS-in-Computer-Science.html">
-            Original program page
-        </a>
+        <div class="footer-container">
+            <div>
+                <h2>WashU</h2>
+                <p>McKelvey School of Engineering</p>
+                <p>Computer Science &amp; Engineering</p>
+                <p>Washington University in St. Louis</p>
+            </div>
+            <div class="footer-links">
+                <a href="#program">Degree pathways</a>
+                <a href="#curriculum">Curriculum</a>
+                <a href="#funding">Tuition and funding</a>
+                <a href="#admissions">Admissions</a>
+            </div>
+            <div class="footer-links">
+                <a href="https://cse.washu.edu/">CSE Department</a>
+                <a href="https://engineering.washu.edu/">McKelvey Engineering</a>
+                <a href="https://cse.washu.edu/academics/graduate/MS-in-Computer-Science.html">Original program page</a>
+                <a href="#top">Back to top &uarr;</a>
+            </div>
+        </div>
+
+        <p class="disclsaimer">
+            CSE 2004 student redesign project — not an official WashU website.
+            Refer to official university sources for current program information.
+        </p>
     </footer>
 
 </body>
 </html>
+
 
 
