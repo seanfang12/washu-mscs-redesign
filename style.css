@@ -895,8 +895,8 @@ footer p {
 
     /* Hero */
     .hero {
-        height: 79vh;
-        min-height: 640px;
+        height: 75vh;
+        min-height: 600px;
         background-position: center;
     }
 
@@ -907,19 +907,19 @@ footer p {
     }
 
     .hero h1 {
-        font-size: clamp(64px, 5.5vw, 96px);
+        font-size: clamp(60px, 5.2vw, 91px);
         line-height: 1.08;
-        margin: 22px 0;
+        margin: 20px 0;
     }
 
     .hero-description {
-        font-size: 22px;
-        max-width: 580px;
+        font-size: 21px;
+        max-width: 550px;
     }
 
     .hero-buttons a {
-        font-size: 16px;
-        padding: 18px 28px;
+        font-size: 15px;
+        padding: 17px 26px;
     }
 
     .section-label {
